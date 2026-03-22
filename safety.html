@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safety - SAFEHEAVEN_INDIA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Felix+Tiling&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-purple-700 shadow-lg fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center">
+          <img src="/images/Screenshot 2026-03-18 103636.png" alt="Logo" class="h-12 w-12 rounded-lg mr-2 border-2 border-orange-500">
+          <div>
+            <h1 class="font-[Felix Tiling] text-white text-xl">SAFEHEAVEN_INDIA</h1>
+            <p class="text-white text-xs italic">Where Safety Meets Empowerment</p>
+          </div>
+        </div>
+        <div class="hidden md:flex space-x-6">
+          <a href="index.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Home</a>
+          <a href="about.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">About</a>
+          <a href="safety.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Safety</a>
+          <a href="empowerment.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Empowerment</a>
+          <a href="community.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Community</a>
+          <a href="contact.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Contact</a>
+          <a href="login.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Login</a>
+          <a href="signup.html" class="text-white hover:text-orange-400 hover:scale-105 transition-all duration-300">Signup</a>
+        </div>
+        <div class="md:hidden">
+          <button id="menu-btn" class="text-white focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                 viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-purple-800">
+      <a href="index.html" class="block px-4 py-2 text-white hover:bg-purple-600">Home</a>
+      <a href="about.html" class="block px-4 py-2 text-white hover:bg-purple-600">About</a>
+      <a href="safety.html" class="block px-4 py-2 text-white hover:bg-purple-600">Safety</a>
+      <a href="empowerment.html" class="block px-4 py-2 text-white hover:bg-purple-600">Empowerment</a>
+      <a href="community.html" class="block px-4 py-2 text-white hover:bg-purple-600">Community</a>
+      <a href="contact.html" class="block px-4 py-2 text-white hover:bg-purple-600">Contact</a>
+      <a href="login.html" class="block px-4 py-2 text-white hover:bg-purple-600">Login</a>
+      <a href="signup.html" class="block px-4 py-2 text-white hover:bg-purple-600">Signup</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-24 bg-gradient-to-r from-purple-600 via-purple-400 to-purple-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 text-center py-16">
+      <h2 class="text-4xl md:text-5xl font-bold">Women’s Safety in India</h2>
+      <p class="mt-4 text-lg md:text-xl italic">Ensuring every woman feels secure, empowered, and ready to thrive.</p>
+    </div>
+  </section>
+
+  <!-- Helpline Cards -->
+  <section class="max-w-7xl mx-auto px-4 py-16">
+    <h3 class="text-3xl font-bold text-purple-800 mb-6 text-center">Emergency Helplines</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-lg hover:scale-105 transition transform border-l-4 border-orange-500">
+        <h4 class="font-bold text-purple-700 mb-2">Police</h4>
+        <p class="text-gray-700 text-sm">Dial 100 for any emergency requiring immediate police intervention.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-lg hover:scale-105 transition transform border-l-4 border-saffron-500">
+        <h4 class="font-bold text-purple-700 mb-2">Women Helpline</h4>
+        <p class="text-gray-700 text-sm">Call 181 for counseling, help, and resources specifically for women in distress.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-lg hover:scale-105 transition transform border-l-4 border-green-500">
+        <p class="text-gray-700 text-sm">Call 102 for medical emergencies and rapid medical assistance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Safety Tips Carousel -->
+  <section class="max-w-7xl mx-auto px-4 py-16 bg-purple-50 rounded-lg shadow-lg">
+    <h3 class="text-3xl font-bold text-purple-800 mb-6 text-center">Quick Safety Tips</h3>
+    <div class="flex overflow-x-auto space-x-6 py-4">
+      <div class="bg-white p-6 rounded-lg shadow-lg flex-shrink-0 w-64 hover:scale-105 transition transform">
+        <h4 class="font-bold text-purple-700 mb-2">Stay Alert</h4>
+        <p>Be aware of your surroundings at all times and trust your instincts.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-lg flex-shrink-0 w-64 hover:scale-105 transition transform">
+        <h4 class="font-bold text-purple-700 mb-2">Share Location</h4>
+        <p>Keep your friends/family updated on your whereabouts, especially at night.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-lg flex-shrink-0 w-64 hover:scale-105 transition transform">
+        <h4 class="font-bold text-purple-700 mb-2">Travel in Groups</h4>
+        <p>Whenever possible, avoid traveling alone and use trusted transportation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Self-Defense Campaign -->
+  <section class="max-w-7xl mx-auto px-4 py-16">
+    <h3 class="text-3xl font-bold text-purple-800 mb-6 text-center">Self-Defense Campaign</h3>
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div class="rounded-lg shadow-lg overflow-hidden">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NocnqfoZAhs?si=aSRApIyWCks903gX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <img src="../images/s1.jpg" alt="Self-Defense" class="rounded-lg shadow-lg hover:scale-105 transition transform">
+        <img src="../images/s3.jpg" alt="Self-Defense" class="rounded-lg shadow-lg hover:scale-105 transition transform">
+        <img src="../images/s4.jpg" alt="Self-Defense" class="rounded-lg shadow-lg hover:scale-105 transition transform">
+        <img src="../images/s2.jpg" alt="Self-Defense" class="rounded-lg shadow-lg hover:scale-105 transition transform">
+      </div>
+    </div>
+    <p class="mt-6 text-gray-700 text-center">Learn practical self-defense techniques to stay safe anytime, anywhere.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-purple-700 text-white py-8 mt-16">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+      <p>© 2025 SAFEHEAVEN_INDIA. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-orange-400">Facebook</a>
+        <a href="#" class="hover:text-orange-400">Twitter</a>
+        <a href="#" class="hover:text-orange-400">Instagram</a>
+      </div>
+    </div>
+  </footer>
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+
+menuBtn.addEventListener("click", () => {
+  mobileMenu.classList.toggle("hidden");
+});
+</script>
+  <script src="js/script.js"></script>
+</body>
+</html>

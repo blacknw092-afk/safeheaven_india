@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - SAFEHEAVEN_INDIA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Felix+Tiling&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-purple-50 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white shadow-2xl rounded-lg p-8 w-full max-w-md border-t-4 border-orange-500">
+    <h2 class="text-3xl font-[Felix Tiling] text-purple-800 mb-4 text-center">SAFEHEAVEN_INDIA</h2>
+    <p class="text-center italic text-gray-600 mb-6">Where Safety Meets Empowerment</p>
+
+    <form action="#" class="space-y-4">
+      <div>
+        <label class="block text-gray-700">Email</label>
+        <input type="email" placeholder="Enter your email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-400">
+      </div>
+      <div>
+        <label class="block text-gray-700">Password</label>
+        <input type="password" placeholder="Enter your password" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-400">
+      </div>
+      <div class="flex justify-between items-center text-sm text-purple-700">
+        <a href="#" class="hover:text-orange-500">Forgot Password?</a>
+        <a href="signup.html" class="hover:text-orange-500">Create Account</a>
+      </div>
+      <button type="submit" class="w-full bg-purple-700 text-white py-2 rounded-lg shadow-lg hover:bg-orange-500 hover:scale-105 transition transform">Login</button>
+    </form>
+  </div>
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const mobileMenu = document.getElementById("mobile-menu");
+
+menuBtn.addEventListener("click", () => {
+  mobileMenu.classList.toggle("hidden");
+});
+</script>
+</body>
+</html>
